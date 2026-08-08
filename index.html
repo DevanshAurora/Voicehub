@@ -1,0 +1,1193 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>VoiceHub AI — Enterprise AI Calling Platform for Real Estate</title>
+  <meta name="description" content="Turn every Product enquiry into your next sale with AI voice calls that qualify buyers, answer questions, schedule site visits, and sync with your CRM 24/7.">
+  <link rel="icon" type="image/png" href="Favicon icon.png">
+  
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+  <!-- 3D Perspective Floor Grid Background Graphic -->
+  <div class="perspective-grid-bg" aria-hidden="true">
+    <div class="perspective-grid-canvas">
+      <!-- Horizon Atmospheric Fade Blur -->
+      <div class="grid-horizon-fade"></div>
+      
+      <!-- Central Technical Vertical Centerline -->
+      <div class="grid-center-line"></div>
+      
+      <!-- Dynamic Moving 3D Perspective Floor Plane Grid -->
+      <div class="perspective-3d-floor-plane"></div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo">
+        <img src="Untitled Project - illustrationImage (5).png" alt="VoiceHub AI Logo">
+
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="#about-us" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#book-meeting" class="btn btn-teal-outline btn-book-meeting">Book a Meeting</a>
+        <a href="#pricing" class="btn btn-primary">Get Started</a>
+        <button class="btn-icon theme-toggle-btn" aria-label="Toggle Theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- HOME / HERO SECTION -->
+  <section id="home" class="hero-section">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-content">
+          <span class="eyebrow">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2zm0 18a8 8 0 1 1 8-8 8 8 0 0 1-8 8z"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+            AI CALLING PLATFORM FOR REAL ESTATE
+          </span>
+          <h1 class="heading-xl">Turn Every Product Enquiry Into Your Next Sale.</h1>
+          <p class="text-lead" style="margin-top: 16px;">
+            Respond to every lead instantly with AI voice calls that qualify buyers, answer questions, schedule site visits, and help your sales team close more deals — 24/7.
+          </p>
+          <div class="hero-buttons">
+            <a href="#pricing" class="btn btn-primary">Get Started</a>
+            <a href="#book-meeting" class="btn btn-teal-outline btn-book-meeting">Book a Meeting</a>
+          </div>
+        </div>
+
+        <div class="hero-visual-wrapper">
+          <div class="hero-call-card">
+            <!-- Call Header -->
+            <div class="call-card-header">
+              <div class="call-status-indicator">
+                <span class="pulse-green-dot"></span>
+                <span class="call-status-text">🟢 Live AI Voice Agent Active</span>
+              </div>
+              <div class="call-timer-wrapper">
+                <span class="call-timer-text" id="heroCallTimer">00:48</span>
+                <div class="waveform-anim">
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                  <span></span>
+                </div>
+              </div>
+            </div>
+
+            <!-- AI Audio Waveform Sample Bar -->
+            <div class="ai-audio-sample-bar" style="display:flex; align-items:center; justify-content:space-between; background:var(--accent-teal-soft); padding:8px 12px; border-radius:10px; margin:8px 0; border:1px solid rgba(14,110,99,0.2);">
+              <div style="display:flex; align-items:center; gap:8px;">
+                <button id="playSampleCallBtn" style="background:var(--accent-secondary); color:#fff; border:none; border-radius:50%; width:28px; height:28px; display:flex; align-items:center; justify-content:center; cursor:pointer; font-size:12px;" aria-label="Play sample AI voice call">▶</button>
+                <span style="font-size:0.8rem; font-weight:600; color:var(--text-primary);">Sample AI Voice Call</span>
+              </div>
+              <span style="font-size:0.75rem; font-weight:600; color:var(--accent-secondary);">HD Voice Model v2.4</span>
+            </div>
+
+            <!-- Improvised AI Real Estate Conversation Body -->
+            <div class="call-conversation-body">
+              <!-- AI Turn 1 -->
+              <div class="chat-row ai-row">
+                <div class="chat-bubble ai-bubble">
+                  <span class="speaker-tag">AI Agent</span>
+                  Hi! Thanks for inquiring with Horizon Luxury Properties. I'm your VoiceHub AI assistant. What property are you looking for today?
+                </div>
+              </div>
+
+              <!-- User Turn 1 -->
+              <div class="chat-row user-row">
+                <div class="chat-bubble user-bubble">
+                  <span class="speaker-tag">Buyer</span>
+                  Looking for a 3-bedroom modern villa in Austin under $600k with pre-approval ready.
+                </div>
+              </div>
+
+              <!-- AI Turn 2 -->
+              <div class="chat-row ai-row">
+                <div class="chat-bubble ai-bubble">
+                  <span class="speaker-tag">AI Agent</span>
+                  Got it! I found 3 matching properties in Travis Heights with pool access. Shall I schedule a site visit for tomorrow at 2:00 PM?
+                </div>
+              </div>
+
+              <!-- User Turn 2 -->
+              <div class="chat-row user-row">
+                <div class="chat-bubble user-bubble">
+                  <span class="speaker-tag">Buyer</span>
+                  Yes please, 2:00 PM works great! Please send me the brochure too.
+                </div>
+              </div>
+
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- COMPETITOR ALTERNATIVE BANNER SECTION -->
+  <section class="alt-banner-section">
+    <div class="alt-banner-container">
+      <!-- Left Avatar -->
+      <div class="alt-avatar-wrapper">
+        <div class="alt-avatar-circle">
+          <svg class="alt-phone-icon" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/>
+          </svg>
+        </div>
+        <div class="alt-verify-badge">
+          <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"/>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Center Text -->
+      <div class="alt-text-content">
+        <div class="alt-eyebrow">★★★★★ #1 REAL ESTATE AI CALLING PLATFORM</div>
+        <h2 class="alt-heading">The Trusted <span class="alt-highlight">VoiceHub AI</span> Alternative</h2>
+        <p class="alt-description">Talk to our team about a custom AI calling plan built for your agency's lead volume and budget.</p>
+      </div>
+
+      <!-- Right CTA Button -->
+      <div class="alt-cta-wrapper">
+        <a href="#book-meeting" class="alt-cta-btn btn-book-meeting">
+          <span>Book a Meeting</span>
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="5" y1="12" x2="19" y2="12"/>
+            <polyline points="12 5 19 12 12 19"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTERPRISE TESTIMONIALS SECTION -->
+  <section class="ent-testimonials-section">
+    <div class="ent-testimonials-bg-glow"></div>
+    <div class="ent-testimonials-container">
+      <div class="ent-testimonials-header">
+        <span class="ent-testimonials-label">Testimonials</span>
+        <h2 class="ent-testimonials-heading">What Our Clients Say</h2>
+        <p class="ent-testimonials-subheading">Real estate professionals trust VoiceHub AI to automate conversations, qualify leads, and grow their business with AI-powered calling.</p>
+      </div>
+
+      <div class="ent-testimonials-grid">
+        <!-- Card 1 -->
+        <div class="ent-testimonial-card">
+          <div>
+            <div class="ent-card-top-row">
+              <div class="ent-client-profile">
+                <img src="img/logo1.png" alt="ReachX Realty Logo" class="ent-client-photo">
+                <div class="ent-client-meta">
+                  <div class="ent-client-name">Shreyas Gadwe</div>
+                  <div class="ent-client-role">Founder & CEO</div>
+                  <div class="ent-client-company">ReachX Realty</div>
+                </div>
+              </div>
+              <div class="ent-card-stars">★★★★★</div>
+            </div>
+
+            <p class="ent-card-review">"VoiceHub AI has completely transformed how we qualify leads. Our sales team now focuses only on high-intent buyers while AI handles every first interaction flawlessly."</p>
+          </div>
+
+          <div class="ent-card-bottom-row">
+            <div class="ent-stat-pills">
+              <span class="ent-stat-pill">📞 24,500 Calls Automated</span>
+              <span class="ent-stat-pill">👥 84% Leads Converted</span>
+              <span class="ent-stat-pill">⚡ +312% ROI</span>
+            </div>
+            <div class="ent-verified-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Verified Client</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="ent-testimonial-card">
+          <div>
+            <div class="ent-card-top-row">
+              <div class="ent-client-profile">
+                <img src="img/logo2.png" alt="Aryan Pvt Ltd Logo" class="ent-client-photo">
+                <div class="ent-client-meta">
+                  <div class="ent-client-name">Aryan Chopde</div>
+                  <div class="ent-client-role">Founder</div>
+                  <div class="ent-client-company">Aryan Pvt Ltd</div>
+                </div>
+              </div>
+              <div class="ent-card-stars">★★★★★</div>
+            </div>
+
+            <p class="ent-card-review">"Handling 4,000+ monthly inquiries for our luxury developments used to be impossible without delays. VoiceHub AI engages buyers instantly, books site visits, and syncs directly to our CRM."</p>
+          </div>
+
+          <div class="ent-card-bottom-row">
+            <div class="ent-stat-pills">
+              <span class="ent-stat-pill">📞 18,200 Calls Automated</span>
+              <span class="ent-stat-pill">👥 78% Leads Converted</span>
+              <span class="ent-stat-pill">⚡ +285% ROI</span>
+            </div>
+            <div class="ent-verified-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Verified Client</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="ent-testimonial-card">
+          <div>
+            <div class="ent-card-top-row">
+              <div class="ent-client-profile">
+                <img src="img/logo3.png" alt="Brijesh Industries Logo" class="ent-client-photo">
+                <div class="ent-client-meta">
+                  <div class="ent-client-name">Brijesh Burrewar</div>
+                  <div class="ent-client-role">Founder & CEO</div>
+                  <div class="ent-client-company">Brijesh Industries Pvt Ltd</div>
+                </div>
+              </div>
+              <div class="ent-card-stars">★★★★★</div>
+            </div>
+
+            <p class="ent-card-review">"The regional accent support and 24/7 responsiveness give our agency a massive edge. We've seen zero lead decay, and our calendar is continuously booked with qualified buyer meetings."</p>
+          </div>
+
+          <div class="ent-card-bottom-row">
+            <div class="ent-stat-pills">
+              <span class="ent-stat-pill">📞 31,000 Calls Automated</span>
+              <span class="ent-stat-pill">👥 92% Leads Converted</span>
+              <span class="ent-stat-pill">⚡ +410% ROI</span>
+            </div>
+            <div class="ent-verified-badge">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="20 6 9 17 4 12"/>
+              </svg>
+              <span>Verified Client</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- WHY VOICEHUB AI / FEATURES SECTION -->
+  <section class="features-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow" style="color: var(--accent-secondary); font-weight: 700;">BUILT FOR REAL ESTATE, NOT GENERIC SALES</span>
+        <h2 class="heading-lg">Why Leading Real Estate Businesses Choose VoiceHub AI</h2>
+        <p class="text-lead" style="margin-top: 12px;">Transform how your agency processes leads, qualifies buyers, and schedules property viewings without adding headcount.</p>
+      </div>
+
+      <div class="grid-12">
+        <div class="col-4">
+          <div class="card-glass card-hover-lift feature-card">
+            <div class="tile-corner-graphic">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="10" r="35" stroke="var(--accent-secondary)" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="50" cy="10" r="20" stroke="var(--accent-primary)" stroke-width="1"/></svg>
+            </div>
+            <h3 class="heading-sm">1. Instant Response</h3>
+            <p class="text-sm">Connect with interested buyers within 10 seconds of an online enquiry submission, capturing lead intent when interest is highest.</p>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="card-glass card-hover-lift feature-card">
+            <div class="tile-corner-graphic">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="10" r="35" stroke="var(--accent-secondary)" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="50" cy="10" r="20" stroke="var(--accent-primary)" stroke-width="1"/></svg>
+            </div>
+            <h3 class="heading-sm">2. Human-like AI Voice</h3>
+            <p class="text-sm">Natural, ultra-low latency voice agents tailored specifically with real estate terminology, regional accents, and property domain knowledge.</p>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="card-glass card-hover-lift feature-card">
+            <div class="tile-corner-graphic">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="10" r="35" stroke="var(--accent-secondary)" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="50" cy="10" r="20" stroke="var(--accent-primary)" stroke-width="1"/></svg>
+            </div>
+            <h3 class="heading-sm">3. Lead Qualification</h3>
+            <p class="text-sm">Automatically verify buyer budget, timeframe, financing status, and property requirements before passing qualified hot leads to agents.</p>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="card-glass card-hover-lift feature-card">
+            <div class="tile-corner-graphic">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="10" r="35" stroke="var(--accent-secondary)" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="50" cy="10" r="20" stroke="var(--accent-primary)" stroke-width="1"/></svg>
+            </div>
+            <h3 class="heading-sm">4. Site Visit Booking</h3>
+            <p class="text-sm">Directly access agent calendars to schedule live or virtual site visits, sending instant SMS and email calendar invitations.</p>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="card-glass card-hover-lift feature-card">
+            <div class="tile-corner-graphic">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="10" r="35" stroke="var(--accent-secondary)" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="50" cy="10" r="20" stroke="var(--accent-primary)" stroke-width="1"/></svg>
+            </div>
+            <h3 class="heading-sm">5. CRM Synchronization</h3>
+            <p class="text-sm">Full two-way synchronization with Salesforce, HubSpot, Zoho, and major real estate CRMs with transcribed call audio and summaries.</p>
+          </div>
+        </div>
+
+        <div class="col-4">
+          <div class="card-glass card-hover-lift feature-card">
+            <div class="tile-corner-graphic">
+              <svg width="60" height="60" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg"><circle cx="50" cy="10" r="35" stroke="var(--accent-secondary)" stroke-width="1.5" stroke-dasharray="3 3"/><circle cx="50" cy="10" r="20" stroke="var(--accent-primary)" stroke-width="1"/></svg>
+            </div>
+            <h3 class="heading-sm">6. Real-Time Analytics</h3>
+            <p class="text-sm">Gain deep conversion intelligence with call metrics, buyer sentiment analysis, objection tracking, and campaign ROI dashboards.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- HOW IT WORKS TIMELINE SECTION -->
+  <section id="how-it-works" class="how-it-works-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">AUTOMATED WORKFLOW</span>
+        <h2 class="heading-lg">How VoiceHub AI Works in 7 Seamless Steps</h2>
+        <p class="text-lead" style="margin-top: 12px;">From initial lead submission to site visit calendar booking and CRM notification.</p>
+      </div>
+
+      <div class="workflow-container">
+        <div class="workflow-step">
+          <div class="step-number">1</div>
+          <div>
+            <h3 class="heading-sm">Property Enquiry Received</h3>
+            <p class="text-sm">Buyer submits a lead form on Zillow, Realtor.com, Google Ads, or your property website.</p>
+          </div>
+        </div>
+
+        <div class="workflow-step">
+          <div class="step-number">2</div>
+          <div>
+            <h3 class="heading-sm">AI Voice Call Initiated</h3>
+            <p class="text-sm">VoiceHub AI triggers an instant outbound call within seconds, establishing contact while lead intent is active.</p>
+          </div>
+        </div>
+
+        <div class="workflow-step">
+          <div class="step-number">3</div>
+          <div>
+            <h3 class="heading-sm">Buyer Requirements Qualified</h3>
+            <p class="text-sm">AI asks targeted real estate questions regarding budget, financing, desired move-in timeline, and bedrooms.</p>
+          </div>
+        </div>
+
+        <div class="workflow-step">
+          <div class="step-number">4</div>
+          <div>
+            <h3 class="heading-sm">Property Questions Answered</h3>
+            <p class="text-sm">AI provides precise details on floor plans, pricing sheets, HOA fees, school districts, and amenities.</p>
+          </div>
+        </div>
+
+        <div class="workflow-step">
+          <div class="step-number">5</div>
+          <div>
+            <h3 class="heading-sm">Site Visit Scheduled</h3>
+            <p class="text-sm">AI checks listing agent availability in real-time and books a site visit directly into Google Calendar or Outlook.</p>
+          </div>
+        </div>
+
+        <div class="workflow-step">
+          <div class="step-number">6</div>
+          <div>
+            <h3 class="heading-sm">CRM Instantly Updated</h3>
+            <p class="text-sm">Full conversation audio transcript, qualification score, and summary are pushed to Salesforce / HubSpot.</p>
+          </div>
+        </div>
+
+        <div class="workflow-step">
+          <div class="step-number">7</div>
+          <div>
+            <h3 class="heading-sm">Sales Team Notified</h3>
+            <p class="text-sm">Agent receives an instant Slack or SMS notification with high-priority buyer summary for follow-up.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- HOW VOICEHUB AI HELPS BUSINESS OWNERS SECTION -->
+  <section class="portfolio-section" id="business-impact">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">TRANSFORMING REAL ESTATE BUSINESSES</span>
+        <h2 class="heading-lg">How VoiceHub AI Calling Agent Empowers Business Owners</h2>
+        <p class="text-lead" style="margin-top: 12px;">Discover how real estate developers, agency owners, and sales leaders scale lead qualification and property tour bookings with automated AI telephony software.</p>
+      </div>
+
+      <!-- How VoiceHub AI Works - Pure Creative Image Graphic (Theme-Aware Palette) -->
+      <div class="card-glass workflow-infographic-card" style="padding: 20px; border-radius: var(--radius-xl); border: 1.5px solid var(--border-color); box-shadow: var(--shadow-depth-md); text-align: center;">
+        <div style="margin-bottom: 16px;">
+          <h3 class="heading-md" style="font-weight: 800; margin-top: 4px;">How VoiceHub AI Works from Lead Ingestion to CRM Booking</h3>
+        </div>
+
+        <div style="width: 100%; border-radius: var(--radius-lg); overflow: hidden; border: 1px solid var(--border-color); box-shadow: var(--shadow-depth-sm);">
+          <img src="images/voicehub_ai_working_light.jpg" alt="How VoiceHub AI Works Visual Workflow Graphic (Light Theme)" class="theme-img-light" style="width: 100%; height: auto; display: block; object-fit: cover;" loading="lazy">
+          <img src="images/voicehub_ai_working_dark.jpg" alt="How VoiceHub AI Works Visual Workflow Graphic (Dark Theme)" class="theme-img-dark" style="width: 100%; height: auto; display: block; object-fit: cover;" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- PRICING SECTION -->
+  <section id="pricing" class="pricing-section">
+    <div class="container">
+      <div class="section-header">
+        <span class="eyebrow">TRANSPARENT ENTERPRISE PRICING</span>
+        <h2 class="heading-lg">Flexible Plans for Teams of Every Size</h2>
+        <p class="text-lead" style="margin-top: 12px;">Choose the plan that fits your property portfolio. Upgrade, downgrade, or cancel anytime.</p>
+      </div>
+
+      <!-- Billing Switcher -->
+      <div class="pricing-toggle-wrapper">
+        <span class="pricing-toggle-label">Monthly Billing</span>
+        <label class="pricing-switch-label">
+          <input type="checkbox" id="billing-toggle">
+          <span class="toggle-slider" id="toggle-slider"></span>
+        </label>
+        <span class="pricing-toggle-label">Yearly Billing</span>
+        <span class="badge badge-coral save-badge">Save 20%</span>
+      </div>
+
+      <div class="grid-12">
+        <!-- Starter Plan -->
+        <div class="col-4">
+          <div class="card-glass pricing-card">
+            <div class="plan-header">
+              <h3 class="heading-sm">Starter Broker</h3>
+              <p class="text-sm">Perfect for boutique brokers &amp; individual agents</p>
+            </div>
+            <div class="price-tag"><span id="price-starter">₹2,999</span></div>
+            <div class="text-sm billing-cycle-text">/month</div>
+            <ul class="feature-list">
+              <li>✓ <strong>1,500 AI Call Minutes</strong> / mo</li>
+              <li>✓ 1 Dedicated +91 AI Phone Number</li>
+              <li>✓ Automated Buyer Lead Qualification</li>
+              <li>✓ Site Visit Scheduling &amp; Calendar Sync</li>
+              <li>✓ Instant WhatsApp &amp; SMS Confirmations</li>
+              <li>✓ Email &amp; Chat Support</li>
+            </ul>
+            <a href="#payment-modal" class="btn btn-teal-outline pricing-btn" data-plan-name="Starter Broker" data-price-monthly="₹2,999" data-price-yearly="₹39,999">Choose Starter</a>
+          </div>
+        </div>
+
+        <!-- Growth Plan (Featured) -->
+        <div class="col-4">
+          <div class="card-glass pricing-card popular">
+            <span class="badge badge-coral popular-badge">RECOMMENDED</span>
+            <div class="plan-header">
+              <h3 class="heading-sm">Agency &amp; Growth</h3>
+              <p class="text-sm">Ideal for growing real estate agencies &amp; developers</p>
+            </div>
+            <div class="price-tag"><span id="price-growth">₹5,999</span></div>
+            <div class="text-sm billing-cycle-text">/month</div>
+            <ul class="feature-list">
+              <li>✓ <strong>5,000 AI Call Minutes</strong> / mo</li>
+              <li>✓ 5 Dedicated +91 AI Phone Numbers</li>
+              <li>✓ Indian Regional Accents (Hindi &amp; English)</li>
+              <li>✓ Full CRM Integration (LeadSquared / Zoho / Salesforce)</li>
+              <li>✓ Custom AI Voice Tone &amp; Scripts</li>
+              <li>✓ Real-Time Call Transcripts &amp; Audio Recordings</li>
+              <li>✓ 24/7 Priority Phone Support</li>
+            </ul>
+            <a href="#payment-modal" class="btn btn-primary pricing-btn" data-plan-name="Agency & Growth" data-price-monthly="₹5,999" data-price-yearly="₹69,999">Choose Growth</a>
+          </div>
+        </div>
+
+        <!-- Enterprise Plan -->
+        <div class="col-4">
+          <div class="card-glass pricing-card">
+            <div class="plan-header">
+              <h3 class="heading-sm">Developer Enterprise</h3>
+              <p class="text-sm">Built for large builders, developers &amp; commercial groups</p>
+            </div>
+            <div class="price-tag"><span id="price-enterprise">₹9,999</span></div>
+            <div class="text-sm billing-cycle-text">/month</div>
+            <ul class="feature-list">
+              <li>✓ <strong>15,000+ AI Call Minutes</strong> / mo</li>
+              <li>✓ Unlimited Dedicated AI Numbers</li>
+              <li>✓ Multilingual Support (Hindi, English, Marathi, Tamil, Telugu)</li>
+              <li>✓ Custom Voice Cloning &amp; Domain AI Training</li>
+              <li>✓ Dedicated Solutions Architect &amp; Account Manager</li>
+              <li>✓ 99.99% SLA Uptime &amp; Bank-Grade Security</li>
+            </ul>
+            <a href="#payment-modal" class="btn btn-teal-outline pricing-btn" data-plan-name="Developer Enterprise" data-price-monthly="₹9,999" data-price-yearly="₹99,999">Choose Enterprise</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- FAQ Accordion -->
+      <div class="faq-container">
+        <h3 class="heading-md text-center" style="margin-bottom: 24px;">Frequently Asked Questions</h3>
+        
+        <div class="faq-item active">
+          <div class="faq-question">
+            <span>How realistic does the VoiceHub AI agent sound?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            Our AI voice models are built using neural speech synthesis optimized specifically for real estate conversations. Latency is under 500ms, making the dialogue completely natural and indistinguishable from human sales representatives.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Can the AI answer complex questions about specific property floor plans?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            Yes! Through our Document Management Hub, you can upload PDF floor plans, brochures, HOA rulebooks, and pricing sheets. The AI indexes these documents instantly to answer precise questions about square footage, amenities, and pricing.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>How does calendar booking work for site visits?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            VoiceHub AI integrates directly with your team's Google Calendar or Outlook calendars. When a buyer agrees to a viewing, the AI checks available open slots in real-time and books the appointment, sending instant invitations to both buyer and agent.
+          </div>
+        </div>
+
+        <div class="faq-item">
+          <div class="faq-question">
+            <span>Which CRMs are supported out of the box?</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          </div>
+          <div class="faq-answer">
+            We provide native 1-click integrations with Salesforce, HubSpot, Zoho CRM, Follow Up Boss, and Pipedrive. We also provide custom Webhooks and Zapier / Make integration endpoints.
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT US SECTION -->
+  <section id="about-us" class="about-section">
+    <div class="container">
+      <!-- Main Header -->
+      <div class="section-header">
+        <span class="eyebrow">ABOUT VOICEHUB AI</span>
+        <h2 class="heading-lg">We Believe Every Product Enquiry Deserves an Instant Response</h2>
+        <p class="text-lead" style="margin-top: 16px;">
+          In real estate, timing is everything. A lead that goes unanswered for even 10 minutes is a lead that's already calling your competitor. That's the problem VoiceHub AI was built to solve.
+        </p>
+      </div>
+
+      <!-- Our Story & Why We Built This Side-by-Side Card Grid -->
+      <div class="grid-12" style="margin-bottom: var(--space-8);">
+        <div class="col-6">
+          <div class="card-glass about-card">
+            <span class="eyebrow">OUR STORY</span>
+            <h3 class="heading-sm" style="margin: 8px 0 12px 0;">Our Story</h3>
+            <p class="text-sm" style="line-height: 1.7; color: var(--text-secondary);">
+              VoiceHub AI was born from a simple observation: real estate teams were losing deals not because their properties weren't good enough, but because their response times weren't fast enough. Sales teams were buried in manual follow-ups, missed calls, and after-hours enquiries that went cold before anyone picked up the phone.
+            </p>
+            <div class="about-quote-box" style="margin-top: 16px; padding: 14px 18px; background: var(--accent-teal-soft); border-left: 3px solid var(--accent-secondary); border-radius: var(--radius-sm);">
+              <p class="text-sm" style="font-weight: 500; color: var(--text-primary);">
+                We set out to build an AI voice agent that doesn't just answer calls — it thinks, qualifies, and acts like your best sales rep, available 24/7, never taking a day off.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-6">
+          <div class="card-glass about-card">
+            <span class="eyebrow">MISSION &amp; DRIVER</span>
+            <h3 class="heading-sm" style="margin: 8px 0 12px 0;">Why We Built This</h3>
+            <p class="text-sm" style="line-height: 1.7; color: var(--text-secondary);">
+              We talked to hundreds of real estate agents and sales leaders, and heard the same story again and again: too many leads, too little time, and too much revenue slipping through the cracks. The agents who won weren't always the best negotiators — they were the ones who called back first.
+            </p>
+            <div class="about-quote-box" style="margin-top: 16px; padding: 14px 18px; background: var(--accent-coral-soft); border-left: 3px solid var(--accent-primary); border-radius: var(--radius-sm);">
+              <p class="text-sm" style="font-weight: 600; color: var(--text-primary);">
+                VoiceHub AI exists so that speed-to-lead is never the reason you lose a sale again.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- What We Do Container -->
+      <div class="card-glass" style="margin-bottom: var(--space-8); padding: var(--space-6);">
+        <span class="eyebrow">PLATFORM CAPABILITIES</span>
+        <h3 class="heading-md" style="margin: 8px 0 12px 0;">What We Do</h3>
+        <p class="text-lead" style="margin-bottom: 24px;">
+          VoiceHub AI is an intelligent AI calling platform purpose-built for real estate. Our AI voice agent:
+        </p>
+
+        <div class="grid-12">
+          <div class="col-6">
+            <div class="about-feature-item" style="display:flex; gap:12px; margin-bottom:16px;">
+              <div style="width:24px; height:24px; border-radius:50%; background:var(--accent-teal-soft); color:var(--accent-secondary); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-weight:bold;">✓</div>
+              <div>
+                <strong style="color:var(--text-primary);">Answers every enquiry instantly</strong> — no more missed leads, no more waiting on hold
+              </div>
+            </div>
+            <div class="about-feature-item" style="display:flex; gap:12px; margin-bottom:16px;">
+              <div style="width:24px; height:24px; border-radius:50%; background:var(--accent-teal-soft); color:var(--accent-secondary); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-weight:bold;">✓</div>
+              <div>
+                <strong style="color:var(--text-primary);">Qualifies buyers in real time</strong> — asking the right questions to understand budget, timeline, and intent
+              </div>
+            </div>
+            <div class="about-feature-item" style="display:flex; gap:12px; margin-bottom:16px;">
+              <div style="width:24px; height:24px; border-radius:50%; background:var(--accent-teal-soft); color:var(--accent-secondary); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-weight:bold;">✓</div>
+              <div>
+                <strong style="color:var(--text-primary);">Schedules site visits automatically</strong> — syncing directly to your calendar and your team's schedule
+              </div>
+            </div>
+          </div>
+
+          <div class="col-6">
+            <div class="about-feature-item" style="display:flex; gap:12px; margin-bottom:16px;">
+              <div style="width:24px; height:24px; border-radius:50%; background:var(--accent-coral-soft); color:var(--accent-primary); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-weight:bold;">✓</div>
+              <div>
+                <strong style="color:var(--text-primary);">Syncs seamlessly with your CRM</strong> — Salesforce and other platforms updated instantly, with zero manual data entry
+              </div>
+            </div>
+            <div class="about-feature-item" style="display:flex; gap:12px; margin-bottom:16px;">
+              <div style="width:24px; height:24px; border-radius:50%; background:var(--accent-coral-soft); color:var(--accent-primary); display:flex; align-items:center; justify-content:center; flex-shrink:0; font-weight:bold;">✓</div>
+              <div>
+                <strong style="color:var(--text-primary);">Works around the clock</strong> — nights, weekends, holidays — your AI agent never sleeps
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- What Makes Us Different — Editorial Horizontal Accordion -->
+      <div class="diff-section-container">
+        <div class="text-center" style="margin-bottom: var(--space-6);">
+          <span class="eyebrow">OUR ADVANTAGE</span>
+          <h3 class="heading-lg">What Makes Us Different</h3>
+        </div>
+
+        <div class="diff-accordion-list" id="diffAccordion">
+          
+          <!-- Item 1 (Collapsed by default) -->
+          <div class="diff-accordion-item" data-accordion="item">
+            <button class="diff-accordion-trigger" aria-expanded="false" aria-controls="diff-content-1" id="diff-header-1">
+              <h4 class="diff-item-title">Built for Real Estate, Not Generic Sales</h4>
+              <div class="diff-item-arrow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </button>
+            <div id="diff-content-1" class="diff-accordion-content" role="region" aria-labelledby="diff-header-1">
+              <div class="diff-expanded-body">
+                <p class="diff-expanded-text">
+                  Unlike generic AI tools, VoiceHub AI is trained specifically on real estate conversations — property enquiries, site visit scheduling, buyer objections, and pricing questions. It speaks the language of your industry from day one.
+                </p>
+                <p class="diff-expanded-subtext">
+                  VoiceHub AI understands property specifications, floor plans, pricing structures, buyer budgets, and local neighborhood details — enabling natural, high-converting conversations without lengthy training.
+                </p>
+                <div class="diff-bullets-list">
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Pre-trained on real estate terminology</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Automated site visit booking engine</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Buyer intent &amp; budget qualification</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="diff-accordion-item" data-accordion="item">
+            <button class="diff-accordion-trigger" aria-expanded="false" aria-controls="diff-content-2" id="diff-header-2">
+              <h4 class="diff-item-title">Human-Like, Not Robotic</h4>
+              <div class="diff-item-arrow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </button>
+            <div id="diff-content-2" class="diff-accordion-content" role="region" aria-labelledby="diff-header-2">
+              <div class="diff-expanded-body">
+                <p class="diff-expanded-text">
+                  Our AI voice agent doesn't sound like a scripted IVR system. It listens, adapts, and responds naturally to complex buyer questions.
+                </p>
+                <p class="diff-expanded-subtext">
+                  Powered by low-latency conversational voice synthesis (&lt;10s initiation), VoiceHub AI handles follow-up questions, pricing hesitations, and scheduling preferences with the warmth, fluidity, and professionalism of a top-performing real estate sales rep.
+                </p>
+                <div class="diff-bullets-list">
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Low latency natural voice synthesis</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Context-aware objection handling</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Brand voice customization</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="diff-accordion-item" data-accordion="item">
+            <button class="diff-accordion-trigger" aria-expanded="false" aria-controls="diff-content-3" id="diff-header-3">
+              <h4 class="diff-item-title">Fully Integrated, Not Isolated</h4>
+              <div class="diff-item-arrow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </button>
+            <div id="diff-content-3" class="diff-accordion-content" role="region" aria-labelledby="diff-header-3">
+              <div class="diff-expanded-body">
+                <p class="diff-expanded-text">
+                  VoiceHub AI doesn't just make calls — it plugs directly into your existing CRM and sales stack for immediate team handoffs.
+                </p>
+                <p class="diff-expanded-subtext">
+                  Every conversation becomes structured data. VoiceHub AI automatically logs call recordings, audio transcripts, buyer dossiers, and site visit calendar events straight into your CRM (Salesforce, HubSpot, Zoho, Follow Up Boss) in real time.
+                </p>
+                <div class="diff-bullets-list">
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> 2-Way CRM pipeline synchronization</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Instant SMS tour confirmation links</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Automated lead scoring &amp; dossiers</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="diff-accordion-item" data-accordion="item">
+            <button class="diff-accordion-trigger" aria-expanded="false" aria-controls="diff-content-4" id="diff-header-4">
+              <h4 class="diff-item-title">Built to Scale</h4>
+              <div class="diff-item-arrow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </button>
+            <div id="diff-content-4" class="diff-accordion-content" role="region" aria-labelledby="diff-header-4">
+              <div class="diff-expanded-body">
+                <p class="diff-expanded-text">
+                  Whether you're a solo agent or a national brokerage, VoiceHub AI handles one enquiry or ten thousand with uniform speed.
+                </p>
+                <p class="diff-expanded-subtext">
+                  Eliminate lead drop-off during major property launches. VoiceHub AI can dial hundreds of inbound portal leads simultaneously within 10 seconds, ensuring zero missed enquiries regardless of lead surge or peak hours.
+                </p>
+                <div class="diff-bullets-list">
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Concurrent multi-line outbound capacity</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> 24/7/365 uninterrupted availability</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Zero agent burnout or queue delays</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="diff-accordion-item" data-accordion="item">
+            <button class="diff-accordion-trigger" aria-expanded="false" aria-controls="diff-content-5" id="diff-header-5">
+              <h4 class="diff-item-title">Who We Serve</h4>
+              <div class="diff-item-arrow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </button>
+            <div id="diff-content-5" class="diff-accordion-content" role="region" aria-labelledby="diff-header-5">
+              <div class="diff-expanded-body">
+                <p class="diff-expanded-text">
+                  Purpose-built for real estate agencies, property developers, sales leaders, and brokerages seeking instant lead qualification.
+                </p>
+                <p class="diff-expanded-subtext">
+                  VoiceHub AI empowers agencies and developers to scale sales without scaling headcount. From pre-qualifying Zillow and Meta leads to booking property walkthroughs for active sales agents.
+                </p>
+                <div class="diff-bullets-list">
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Real Estate Agencies</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Property Developers</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Sales &amp; Brokerage Leaders</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 6 -->
+          <div class="diff-accordion-item" data-accordion="item">
+            <button class="diff-accordion-trigger" aria-expanded="false" aria-controls="diff-content-6" id="diff-header-6">
+              <h4 class="diff-item-title">The Technology Behind VoiceHub AI</h4>
+              <div class="diff-item-arrow" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M6 9l6 6 6-6"/>
+                </svg>
+              </div>
+            </button>
+            <div id="diff-content-6" class="diff-accordion-content" role="region" aria-labelledby="diff-header-6">
+              <div class="diff-expanded-body">
+                <p class="diff-expanded-text">
+                  Advanced conversational AI, natural language understanding, and real-time voice processing designed for natural dialogue.
+                </p>
+                <p class="diff-expanded-subtext">
+                  Our architecture combines domain-tuned language models with enterprise telephony infrastructure. Every call undergoes real-time sentiment analysis, intent scoring, and automated CRM record updating.
+                </p>
+                <div class="diff-bullets-list">
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Enterprise-grade SLA &amp; security</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Real-time sentiment &amp; intent NLP</div>
+                  <div class="diff-bullet-item"><span class="diff-bullet-icon">✓</span> Automated call recording &amp; transcript</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- By the Numbers Stats Grid -->
+      <div class="by-numbers-section">
+        <div class="text-center" style="margin-bottom: var(--space-5);">
+          <span class="eyebrow">IMPACT &amp; METRICS</span>
+          <h3 class="heading-lg">By the Numbers</h3>
+        </div>
+
+        <div class="by-numbers-card">
+          <div class="by-numbers-grid">
+            <div class="stat-item">
+              <div class="stat-number">10,000+</div>
+              <div class="stat-label">Conversations Handled</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">85%</div>
+              <div class="stat-label">Buyer Qualification Accuracy</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">24/7</div>
+              <div class="stat-label">Availability, Always On</div>
+            </div>
+            <div class="stat-item">
+              <div class="stat-number">40%</div>
+              <div class="stat-label">Increase in Conversion</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- FINAL HIGH-IMPACT CTA -->
+  <section class="final-cta-section">
+    <div class="container">
+      <div class="final-cta-box">
+        <h2 class="heading-lg">Ready to Convert More Property Leads Into Sales?</h2>
+        <p class="text-lead" style="margin-top: 16px; max-width:640px; margin-left:auto; margin-right:auto;">
+          Join top builders, developers, brokers, and leasing teams who never miss a property enquiry.
+        </p>
+        <div style="display:flex; gap:16px; justify-content:center; margin-top:32px; flex-wrap:wrap;">
+          <a href="#book-meeting" class="btn btn-teal-outline btn-book-meeting">Book a Meeting</a>
+          <a href="#pricing" class="btn btn-primary">Get Started Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- ENTERPRISE FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="Untitled Project - illustrationImage (5).png" alt="VoiceHub AI Logo">
+            <span>VoiceHub AI</span>
+          </a>
+          <p>Every Property Lead Deserves a Conversation.</p>
+          <div class="footer-location">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>LOFT Coworking - IT Park, Bhamti, Subhash Nagar, Trimurti Nagar, Nagpur, Maharashtra 440022</span>
+          </div>
+          <div style="display:flex; gap:12px; margin-top:12px;">
+            <span class="badge badge-teal">SOC2 Certified</span>
+            <span class="badge badge-coral">99.99% Uptime</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Platform</div>
+          <ul class="footer-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#how-it-works">How It Works</a></li>
+            <li><a href="#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Company</div>
+          <ul class="footer-links">
+            <li><a href="#about-us">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="legal.html">Legal & Privacy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Target Users</div>
+          <ul class="footer-links">
+            <li><a href="#home">Real Estate Owners</a></li>
+            <li><a href="#home">Builders & Developers</a></li>
+            <li><a href="#home">Brokers & Agencies</a></li>
+            <li><a href="#home">Leasing Teams</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Get Started</div>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <a href="#book-meeting" class="btn btn-teal-outline btn-book-meeting" style="padding:8px 16px; font-size:0.85rem;">Book a Meeting</a>
+            <a href="#pricing" class="btn btn-primary" style="padding:8px 16px; font-size:0.85rem;">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 VoiceHub AI Technologies Inc. All rights reserved.</div>
+        <div style="display:flex; gap:16px;">
+          <a href="legal.html#privacy" style="color:var(--footer-text-muted); text-decoration:none;">Privacy Policy</a>
+          <a href="legal.html#terms" style="color:var(--footer-text-muted); text-decoration:none;">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- PAYMENT METHODS & CHECKOUT MODAL -->
+  <div id="payment-modal" class="modal-overlay">
+    <div class="modal-box" style="max-width: 560px;">
+      <button class="modal-close">&times;</button>
+      
+      <div style="display:flex; align-items:center; justify-space-between; margin-bottom:16px; border-bottom:1px solid var(--border-color); padding-bottom:14px; gap:12px;">
+        <div>
+          <span class="badge badge-teal" style="font-size:0.75rem;">SECURE CHECKOUT</span>
+          <h3 class="heading-md" id="payment-plan-title" style="margin-top:4px;">Agency &amp; Growth Plan</h3>
+        </div>
+        <div style="text-align:right; margin-left:auto;">
+          <div style="font-size:1.4rem; font-weight:700; color:var(--accent-secondary);" id="payment-plan-price">₹5,999</div>
+          <div class="text-sm" id="payment-plan-cycle" style="color:var(--text-secondary);">/month</div>
+        </div>
+      </div>
+
+      <p class="text-sm" style="margin-bottom:16px;">Select your payment method to activate your VoiceHub AI subscription:</p>
+
+      <!-- Payment Method Switcher Tabs -->
+      <div class="payment-tabs-wrapper" style="display:grid; grid-template-columns: repeat(4, 1fr); gap:8px; margin-bottom:20px;">
+        <button type="button" class="pay-tab-btn active" data-tab="upi" style="padding:10px 4px; text-align:center; border:1px solid var(--accent-secondary); border-radius:10px; background:var(--accent-teal-soft); cursor:pointer; font-weight:600; font-size:0.8rem; color:var(--text-primary);">
+          ⚡ UPI / QR
+        </button>
+        <button type="button" class="pay-tab-btn" data-tab="card" style="padding:10px 4px; text-align:center; border:1px solid var(--border-color); border-radius:10px; background:transparent; cursor:pointer; font-weight:600; font-size:0.8rem; color:var(--text-primary);">
+          💳 Card
+        </button>
+        <button type="button" class="pay-tab-btn" data-tab="netbanking" style="padding:10px 4px; text-align:center; border:1px solid var(--border-color); border-radius:10px; background:transparent; cursor:pointer; font-weight:600; font-size:0.8rem; color:var(--text-primary);">
+          🏦 Net Banking
+        </button>
+        <button type="button" class="pay-tab-btn" data-tab="bank" style="padding:10px 4px; text-align:center; border:1px solid var(--border-color); border-radius:10px; background:transparent; cursor:pointer; font-weight:600; font-size:0.8rem; color:var(--text-primary);">
+          🏢 Bank Wire
+        </button>
+      </div>
+
+      <!-- Payment Tab Contents -->
+
+      <!-- Tab 1: UPI / QR -->
+      <div id="pay-content-upi" class="pay-content-panel" style="display:block;">
+        <div style="background:var(--card-glass); border:1px solid var(--border-color); border-radius:12px; padding:16px; text-align:center; margin-bottom:16px;">
+          <div style="font-size:0.85rem; color:var(--text-secondary); margin-bottom:6px;">Scan QR or pay via Official UPI ID:</div>
+          <div style="font-size:1.15rem; font-weight:700; color:var(--accent-primary); letter-spacing:0.5px; background:rgba(14,110,99,0.1); padding:8px 16px; border-radius:8px; display:inline-block;">devudon958@okicici</div>
+          
+          <div style="display:flex; justify-content:center; gap:8px; margin-top:12px; flex-wrap:wrap;">
+            <span class="badge badge-teal">Google Pay</span>
+            <span class="badge badge-coral">PhonePe</span>
+            <span class="badge badge-teal">Paytm</span>
+            <span class="badge badge-coral">BHIM UPI</span>
+          </div>
+        </div>
+
+        <form id="payment-upi-form">
+          <div class="form-group" style="margin-bottom:12px;">
+            <label class="form-label" style="font-size:0.85rem;">Your Name / Work Email *</label>
+            <input type="text" class="form-input" name="user_email" placeholder="e.g. rahul@agency.com" required>
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label class="form-label" style="font-size:0.85rem;">12-Digit UPI UTR / Transaction Reference ID *</label>
+            <input type="text" class="form-input" name="upi_utr" placeholder="e.g. 329481059281" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Confirm &amp; Activate Plan</button>
+        </form>
+      </div>
+
+      <!-- Tab 2: Credit / Debit Card -->
+      <div id="pay-content-card" class="pay-content-panel" style="display:none;">
+        <form id="payment-card-form">
+          <div class="form-group" style="margin-bottom:10px;">
+            <label class="form-label" style="font-size:0.85rem;">Work Email for Invoice *</label>
+            <input type="email" class="form-input" name="user_email" placeholder="e.g. rahul@agency.com" required>
+          </div>
+          <div class="form-group" style="margin-bottom:10px;">
+            <label class="form-label" style="font-size:0.85rem;">Cardholder Name *</label>
+            <input type="text" class="form-input" name="card_name" placeholder="Name as printed on card" required>
+          </div>
+          <div class="form-group" style="margin-bottom:10px;">
+            <label class="form-label" style="font-size:0.85rem;">Card Number *</label>
+            <input type="text" class="form-input" name="card_number" placeholder="4532 •••• •••• 8921" maxlength="19" required>
+          </div>
+          <div style="display:grid; grid-template-columns: 1fr 1fr; gap:12px; margin-bottom:14px;">
+            <div class="form-group">
+              <label class="form-label" style="font-size:0.85rem;">Expiry *</label>
+              <input type="text" class="form-input" name="card_expiry" placeholder="MM / YY" maxlength="5" required>
+            </div>
+            <div class="form-group">
+              <label class="form-label" style="font-size:0.85rem;">CVV / CVC *</label>
+              <input type="password" class="form-input" name="card_cvv" placeholder="•••" maxlength="4" required>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Pay via Card &amp; Activate</button>
+        </form>
+      </div>
+
+      <!-- Tab 3: Net Banking -->
+      <div id="pay-content-netbanking" class="pay-content-panel" style="display:none;">
+        <form id="payment-netbanking-form">
+          <div class="form-group" style="margin-bottom:12px;">
+            <label class="form-label" style="font-size:0.85rem;">Work Email for Confirmation *</label>
+            <input type="email" class="form-input" name="user_email" placeholder="e.g. rahul@agency.com" required>
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label class="form-label" style="font-size:0.85rem;">Select Your Bank *</label>
+            <select class="form-select" name="bank_name" required>
+              <option value="">Choose Bank...</option>
+              <option value="HDFC Bank">HDFC Bank</option>
+              <option value="ICICI Bank">ICICI Bank</option>
+              <option value="State Bank of India">State Bank of India (SBI)</option>
+              <option value="Axis Bank">Axis Bank</option>
+              <option value="Kotak Mahindra Bank">Kotak Mahindra Bank</option>
+              <option value="Punjab National Bank">Punjab National Bank</option>
+            </select>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Proceed to Net Banking Portal</button>
+        </form>
+      </div>
+
+      <!-- Tab 4: Bank Wire / NEFT -->
+      <div id="pay-content-bank" class="pay-content-panel" style="display:none;">
+        <div style="background:var(--card-glass); border:1px solid var(--border-color); border-radius:12px; padding:14px; font-size:0.85rem; line-height:1.6; margin-bottom:14px;">
+          <div><strong>Account Name:</strong> VoiceHub AI Technologies Inc</div>
+          <div><strong>Account Number:</strong> 50200084920194</div>
+          <div><strong>Bank Name:</strong> HDFC Bank Ltd</div>
+          <div><strong>IFSC Code:</strong> HDFC0000240</div>
+          <div><strong>Branch:</strong> IT Park Branch, Nagpur</div>
+        </div>
+        <form id="payment-bank-form">
+          <div class="form-group" style="margin-bottom:12px;">
+            <label class="form-label" style="font-size:0.85rem;">Company / Business Name *</label>
+            <input type="text" class="form-input" name="company_name" placeholder="Your Agency or Business Name" required>
+          </div>
+          <div class="form-group" style="margin-bottom:14px;">
+            <label class="form-label" style="font-size:0.85rem;">Work Email for Proforma Invoice *</label>
+            <input type="email" class="form-input" name="user_email" placeholder="e.g. rahul@agency.com" required>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Submit Wire Transfer Notice</button>
+        </form>
+      </div>
+
+    </div>
+  </div>
+
+  <!-- MEETING BOOKING MODAL -->
+  <div id="meeting-modal" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close">&times;</button>
+      <h3 class="heading-md" style="margin-bottom:8px;">Schedule an Enterprise AI Demo</h3>
+      <p class="text-sm" style="margin-bottom:20px;">Choose a time with our real estate AI solutions architect.</p>
+      
+      <form id="booking-form">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-input" name="booking_name" placeholder="e.g. Sarah Jenkins" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Work Email</label>
+          <input type="email" class="form-input" name="booking_email" placeholder="sarah@realestatecompany.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-input" name="booking_phone" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Company Type</label>
+          <select class="form-select" name="company_type" required>
+            <option value="">Select Business Role...</option>
+            <option value="Builder">Builder / Developer</option>
+            <option value="Broker">Broker / Real Estate Agency</option>
+            <option value="Owner">Property Owner</option>
+            <option value="Leasing">Leasing Team</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Preferred Date &amp; Time</label>
+          <input type="datetime-local" class="form-input" name="preferred_datetime" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; margin-top:12px;">Confirm Demo Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUCCESS CONFIRMATION MODAL -->
+  <div id="success-modal" class="modal-overlay">
+    <div class="modal-box text-center">
+      <button class="modal-close">&times;</button>
+      <div style="width:60px; height:60px; border-radius:50%; background:var(--accent-teal-soft); color:var(--accent-secondary); display:flex; align-items:center; justify-content:center; margin:0 auto 16px auto;">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h3 class="heading-md">Request Received Successfully!</h3>
+      <p class="text-sm" style="margin:12px 0 24px 0;">Our real estate AI team will contact you within 15 minutes to configure your customized AI call agent sandbox.</p>
+      <button class="btn btn-primary modal-close-trigger">Close Window</button>
+    </div>
+  </div>
+
+  <!-- JAVASCRIPT SCRIPTS -->
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <script src="js/document-manager.js"></script>
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/main.js"></script>
+
+</body>
+</html>

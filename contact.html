@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>Contact Us — VoiceHub AI Real Estate Platform</title>
+  <meta name="description" content="Get in touch with VoiceHub AI sales & enterprise support. Transform your property lead qualification today.">
+  <link rel="icon" type="image/png" href="Favicon icon.png">
+  
+  <link rel="stylesheet" href="css/design-system.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+
+  <!-- 3D Perspective Floor Grid Background Graphic -->
+  <div class="perspective-grid-bg" aria-hidden="true">
+    <div class="perspective-grid-canvas">
+      <!-- Horizon Atmospheric Fade Blur -->
+      <div class="grid-horizon-fade"></div>
+      
+      <!-- Central Technical Vertical Centerline -->
+      <div class="grid-center-line"></div>
+      
+      <!-- Dynamic Moving 3D Perspective Floor Plane Grid -->
+      <div class="perspective-3d-floor-plane"></div>
+    </div>
+  </div>
+
+  <!-- STICKY NAVIGATION BAR -->
+  <header class="navbar">
+    <div class="container navbar-container">
+      <a href="index.html" class="brand-logo">
+        <img src="Untitled Project - illustrationImage (5).png" alt="VoiceHub AI Logo">
+        
+      </a>
+
+      <button class="mobile-toggle" aria-label="Toggle navigation menu">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+      </button>
+
+      <nav>
+        <ul class="nav-menu">
+          <li><a href="index.html#home" class="nav-link">Home</a></li>
+          <li><a href="index.html#how-it-works" class="nav-link">How It Works</a></li>
+          <li><a href="index.html#pricing" class="nav-link">Pricing</a></li>
+          <li><a href="index.html#about-us" class="nav-link">About Us</a></li>
+          <li><a href="contact.html" class="nav-link active">Contact Us</a></li>
+        </ul>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#book-meeting" class="btn btn-teal-outline btn-book-meeting">Book a Meeting</a>
+        <a href="index.html#pricing" class="btn btn-primary">Get Started</a>
+        <button class="btn-icon theme-toggle-btn" aria-label="Toggle Theme"></button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CONTACT HERO -->
+  <section class="contact-hero">
+    <div class="container">
+      <span class="eyebrow">GET IN TOUCH WITH OUR TEAM</span>
+      <h1 class="heading-xl">Let's Discuss Your Real Estate AI Strategy.</h1>
+      <p class="text-lead" style="max-width: 680px; margin: 16px auto 0 auto;">
+        Whether you are a developer with 500 units or a boutique brokerage seeking faster response times, our solutions team is ready to assist.
+      </p>
+    </div>
+  </section>
+
+  <hr class="section-divider">
+
+  <!-- CONTACT MAIN CONTENT GRID -->
+  <section style="padding: 32px 0 80px 0;">
+    <div class="container">
+      <div class="contact-layout">
+        
+        <!-- CONTACT FORM CARD -->
+        <div class="contact-form-card">
+          <h2 class="heading-md" style="margin-bottom: 8px;">Send Us a Message</h2>
+          <p class="text-sm" style="margin-bottom: 24px;">Fill out the details below and an AI specialist will respond within 15 minutes.</p>
+
+          <form id="contact-form">
+            <div class="form-name-row" style="display:grid; grid-template-columns: 1fr 1fr; gap:16px;">
+              <div class="form-group">
+                <label class="form-label">First Name *</label>
+                <input type="text" class="form-input" name="first_name" placeholder="e.g. David" required>
+              </div>
+              <div class="form-group">
+                <label class="form-label">Last Name *</label>
+                <input type="text" class="form-input" name="last_name" placeholder="e.g. Miller" required>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Work Email Address *</label>
+              <input type="email" class="form-input" name="user_email" placeholder="david.miller@developergroup.com" required>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Direct Phone Number</label>
+              <input type="tel" class="form-input" name="phone_number" placeholder="+1 (555) 234-5678">
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Real Estate Industry Role *</label>
+              <select class="form-select" name="industry_role" required>
+                <option value="">Select your organization type...</option>
+                <option value="Real Estate Owner">Real Estate Owner</option>
+                <option value="Builder / Developer">Builder / Developer</option>
+                <option value="Real Estate Brokerage">Real Estate Brokerage / Agency</option>
+                <option value="Leasing Team">Leasing Team</option>
+                <option value="PropTech Partner">PropTech Partner</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">Estimated Monthly Lead Volume</label>
+              <select class="form-select" name="lead_volume">
+                <option value="Under 250">Under 250 leads / month</option>
+                <option value="250 - 1000">250 - 1,000 leads / month</option>
+                <option value="1000 - 5000">1,000 - 5,000 leads / month</option>
+                <option value="5000+">5,000+ leads / month (Enterprise)</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label">How can VoiceHub AI assist your team? *</label>
+              <textarea class="form-textarea" name="message" rows="4" placeholder="Tell us about your current enquiry pipeline, CRM tools, or specific requirements..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%; margin-top:8px;">Send Inquiry Message</button>
+          </form>
+        </div>
+
+        <!-- BUSINESS INFORMATION & VECTOR MAP -->
+        <div class="contact-info-card">
+          <div class="card-glass">
+            <h3 class="heading-sm" style="margin-bottom: 20px;">Corporate Headquarters & Contact Details</h3>
+            
+            <div style="display:flex; flex-direction:column; gap:20px;">
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                </div>
+                <div>
+                  <strong>Corporate Headquarters &amp; Operations</strong>
+                  <p class="text-sm">LOFT Coworking - IT Park, Bhamti, Subhash Nagar, Trimurti Nagar, Nagpur, Maharashtra 440022</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                </div>
+                <div>
+                  <strong>Enterprise Sales & Support Line</strong>
+                  <p class="text-sm">+1 (800) 555-VOICE (8642)</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                </div>
+                <div>
+                  <strong>Email Inquiries</strong>
+                  <p class="text-sm">sales@voicehubai.com | support@voicehubai.com</p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                </div>
+                <div>
+                  <strong>Support Hours</strong>
+                  <p class="text-sm">24/7 AI Automated Agent Availability<br>Human Enterprise Team: Mon-Fri 8:00 AM - 8:00 PM EST</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- EMBEDDED GOOGLE MAP -->
+          <div class="map-placeholder" style="border-radius: var(--radius-lg); overflow: hidden; height: 280px; border: 1px solid var(--border-color);">
+            <iframe 
+              src="https://maps.google.com/maps?q=LOFT%20Coworking%20-%20IT%20Park%2C%20Bhamti%2C%20Subhash%20Nagar%2C%20Trimurti%20Nagar%2C%20Nagpur%2C%20Maharashtra%20440022&t=&z=16&ie=UTF8&iwloc=&output=embed" 
+              width="100%" 
+              height="100%" 
+              style="border:0;" 
+              allowfullscreen="" 
+              loading="lazy" 
+              referrerpolicy="no-referrer-when-downgrade"
+              title="VoiceHub AI Office Location Map - LOFT Coworking Nagpur">
+            </iframe>
+          </div>
+
+          <!-- BOOK A MEETING CALLOUT CTA -->
+          <div class="card-glass text-center" style="background: linear-gradient(135deg, var(--card-glass) 0%, var(--accent-teal-soft) 100%);">
+            <h3 class="heading-sm">Prefer a Direct Live Calendar Demo?</h3>
+            <p class="text-sm" style="margin: 8px 0 16px 0;">Schedule 20 minutes with our technical leads to view live call benchmarking.</p>
+            <a href="#book-meeting" class="btn btn-teal-outline btn-book-meeting">Book a Meeting Now</a>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ENTERPRISE FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand-logo">
+            <img src="Untitled Project - illustrationImage (5).png" alt="VoiceHub AI Logo">
+            <span>VoiceHub AI</span>
+          </a>
+          <p>Every Property Lead Deserves a Conversation.</p>
+          <div class="footer-location">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+              <circle cx="12" cy="10" r="3"/>
+            </svg>
+            <span>LOFT Coworking - IT Park, Bhamti, Subhash Nagar, Trimurti Nagar, Nagpur, Maharashtra 440022</span>
+          </div>
+          <div style="display:flex; gap:12px; margin-top:12px;">
+            <span class="badge badge-teal">SOC2 Certified</span>
+            <span class="badge badge-coral">99.99% Uptime</span>
+          </div>
+        </div>
+
+        <div>
+          <div class="footer-heading">Platform</div>
+          <ul class="footer-links">
+            <li><a href="index.html#home">Home</a></li>
+            <li><a href="index.html#how-it-works">How It Works</a></li>
+            <li><a href="index.html#pricing">Pricing</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Company</div>
+          <ul class="footer-links">
+            <li><a href="index.html#about-us">About Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
+            <li><a href="legal.html">Legal & Privacy</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Target Users</div>
+          <ul class="footer-links">
+            <li><a href="index.html#home">Real Estate Owners</a></li>
+            <li><a href="index.html#home">Builders & Developers</a></li>
+            <li><a href="index.html#home">Brokers & Agencies</a></li>
+            <li><a href="index.html#home">Leasing Teams</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-heading">Get Started</div>
+          <div style="display:flex; flex-direction:column; gap:10px;">
+            <a href="#book-meeting" class="btn btn-teal-outline btn-book-meeting" style="padding:8px 16px; font-size:0.85rem;">Book a Meeting</a>
+            <a href="index.html#pricing" class="btn btn-primary" style="padding:8px 16px; font-size:0.85rem;">Get Started</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>© 2026 VoiceHub AI Technologies Inc. All rights reserved.</div>
+        <div style="display:flex; gap:16px;">
+          <a href="legal.html#privacy" style="color:var(--footer-text-muted); text-decoration:none;">Privacy Policy</a>
+          <a href="legal.html#terms" style="color:var(--footer-text-muted); text-decoration:none;">Terms & Conditions</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MEETING MODAL -->
+  <div id="meeting-modal" class="modal-overlay">
+    <div class="modal-box">
+      <button class="modal-close">&times;</button>
+      <h3 class="heading-md" style="margin-bottom:8px;">Schedule an Enterprise AI Demo</h3>
+      <p class="text-sm" style="margin-bottom:20px;">Choose a time with our real estate AI solutions architect.</p>
+      
+      <form id="booking-form">
+        <div class="form-group">
+          <label class="form-label">Full Name</label>
+          <input type="text" class="form-input" name="booking_name" placeholder="e.g. Sarah Jenkins" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Work Email</label>
+          <input type="email" class="form-input" name="booking_email" placeholder="sarah@realestatecompany.com" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Phone Number</label>
+          <input type="tel" class="form-input" name="booking_phone" placeholder="+91 98765 43210" required>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Company Type</label>
+          <select class="form-select" name="company_type" required>
+            <option value="">Select Business Role...</option>
+            <option value="Builder">Builder / Developer</option>
+            <option value="Broker">Broker / Real Estate Agency</option>
+            <option value="Owner">Property Owner</option>
+            <option value="Leasing">Leasing Team</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label class="form-label">Preferred Date &amp; Time</label>
+          <input type="datetime-local" class="form-input" name="preferred_datetime" required>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width:100%; margin-top:12px;">Confirm Demo Booking</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- SUCCESS MODAL -->
+  <div id="success-modal" class="modal-overlay">
+    <div class="modal-box text-center">
+      <button class="modal-close">&times;</button>
+      <div style="width:60px; height:60px; border-radius:50%; background:var(--accent-teal-soft); color:var(--accent-secondary); display:flex; align-items:center; justify-content:center; margin:0 auto 16px auto;">
+        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+      </div>
+      <h3 class="heading-md">Request Received Successfully!</h3>
+      <p class="text-sm" style="margin:12px 0 24px 0;">Our real estate AI team will contact you within 15 minutes to configure your customized AI call agent sandbox.</p>
+      <button class="btn btn-primary modal-close-trigger">Close Window</button>
+    </div>
+  </div>
+
+  <script src="js/theme.js"></script>
+  <script src="js/navigation.js"></script>
+  <!-- EmailJS SDK -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
