@@ -628,6 +628,17 @@
   color: var(--accent-primary);
 }
 
+/* Footer 3-Column SEO & Services Grid */
+.footer-seo-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+  padding-top: 32px;
+  margin-top: 32px;
+  margin-bottom: 32px;
+  border-top: 1px solid var(--footer-border);
+}
+
 .footer-bottom {
   padding-top: var(--space-4);
   border-top: 1px solid var(--footer-border);
@@ -642,6 +653,10 @@
   .footer-grid {
     grid-template-columns: 1fr 1fr;
     gap: 32px 24px;
+  }
+  .footer-seo-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
   }
 }
 

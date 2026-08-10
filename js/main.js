@@ -1,16 +1,5 @@
 /* VoiceHub AI - Main Application Logic */
 
-// Initialize EmailJS SDK when script loads
-if (typeof emailjs !== 'undefined') {
-  try {
-    emailjs.init({
-      publicKey: "ptMS0nIGFIEfRjujE",
-    });
-  } catch (err) {
-    console.error('EmailJS Initialization Error:', err);
-  }
-}
-
 document.addEventListener('DOMContentLoaded', () => {
 
   // Sample AI Voice Call Audio Toggle
@@ -216,130 +205,217 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Handle Payment Form Submissions (UPI, Card, Netbanking, Bank Wire)
+  // Helper function for submission status confirmation modal (Success vs Error)
+  function showStatusModal(isSuccess, headlineText, messageText) {
+    if (!successModal) return;
+
+    const iconContainer = successModal.querySelector('#modal-icon-container');
+    const headline = successModal.querySelector('#modal-headline');
+    const message = successModal.querySelector('#modal-message');
+
+    if (isSuccess) {
+      if (iconContainer) {
+        iconContainer.style.background = 'rgba(16, 185, 129, 0.15)';
+        iconContainer.style.color = '#10B981';
+        iconContainer.innerHTML = '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>';
+      }
+      if (headline) headline.textContent = headlineText || 'Request Received Successfully!';
+      if (message) message.textContent = messageText || 'Our real estate AI team will contact you within 15 minutes to configure your customized AI call agent sandbox.';
+    } else {
+      if (iconContainer) {
+        iconContainer.style.background = 'rgba(239, 68, 68, 0.15)';
+        iconContainer.style.color = '#EF4444';
+        iconContainer.innerHTML = '<svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>';
+      }
+      if (headline) headline.textContent = headlineText || 'Something Went Wrong';
+      if (message) message.textContent = messageText || 'We couldn\'t submit your message. Please check your information and try again.';
+    }
+
+    openModal(successModal);
+  }
+
+  // FormSubmit AJAX Endpoint
+  const FORMSUBMIT_AJAX_URL = 'https://formsubmit.co/ajax/4fc3f26e58a247ee07927ed66df4863f';
+
+  // Contact Form Submission Handler (#contact-form)
+  const contactForm = document.querySelector('#contact-form');
+  if (contactForm) {
+    contactForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const submitBtn = contactForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn ? submitBtn.innerHTML : 'Send Inquiry Message';
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending...';
+      }
+
+      try {
+        const formData = new FormData(contactForm);
+        const response = await fetch(FORMSUBMIT_AJAX_URL, {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/json'
+          },
+          body: formData
+        });
+
+        const data = await response.json();
+
+        if (response.ok && (data.success === 'true' || data.success === true || data.success === undefined)) {
+          showStatusModal(
+            true,
+            'Request Received Successfully!',
+            'Our real estate AI team will contact you within 15 minutes to configure your customized AI call agent sandbox.'
+          );
+          contactForm.reset();
+        } else {
+          const errorMsg = data.message || 'There was an issue processing your request. Please try again.';
+          showStatusModal(
+            false,
+            'Something Went Wrong',
+            errorMsg
+          );
+        }
+      } catch (err) {
+        console.error('FormSubmit AJAX Error:', err);
+        showStatusModal(
+          false,
+          'Something Went Wrong',
+          'A network error occurred. Please check your internet connection and try submitting again.'
+        );
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalText;
+        }
+      }
+    });
+  }
+
+  // Booking Modal Form Submission Handler (#booking-form)
+  const bookingForm = document.querySelector('#booking-form');
+  if (bookingForm) {
+    bookingForm.addEventListener('submit', async (e) => {
+      e.preventDefault();
+
+      const submitBtn = bookingForm.querySelector('button[type="submit"]');
+      const originalText = submitBtn ? submitBtn.innerHTML : 'Confirm Demo Booking';
+
+      if (submitBtn) {
+        submitBtn.disabled = true;
+        submitBtn.innerHTML = 'Sending...';
+      }
+
+      try {
+        const formData = new FormData(bookingForm);
+        const response = await fetch(FORMSUBMIT_AJAX_URL, {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/json'
+          },
+          body: formData
+        });
+
+        const data = await response.json();
+
+        if (response.ok && (data.success === 'true' || data.success === true || data.success === undefined)) {
+          if (meetingModal) meetingModal.classList.remove('active');
+          showStatusModal(
+            true,
+            'Demo Request Received!',
+            'Our AI solution architect will reach out shortly to confirm your demo booking time slot.'
+          );
+          bookingForm.reset();
+        } else {
+          showStatusModal(
+            false,
+            'Something Went Wrong',
+            'Unable to submit demo booking request. Please check your details and try again.'
+          );
+        }
+      } catch (err) {
+        console.error('Booking Form AJAX Error:', err);
+        showStatusModal(
+          false,
+          'Something Went Wrong',
+          'A network error occurred while submitting your demo request. Please try again.'
+        );
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalText;
+        }
+      }
+    });
+  }
+
+  // Handle Payment Form Submissions (UPI, Card, Netbanking, Bank Wire) via FormSubmit AJAX
   const paymentForms = document.querySelectorAll('#payment-upi-form, #payment-card-form, #payment-netbanking-form, #payment-bank-form');
   paymentForms.forEach(form => {
-    form.addEventListener('submit', (e) => {
+    form.addEventListener('submit', async (e) => {
       e.preventDefault();
-      const planTitle = document.querySelector('#payment-plan-title')?.textContent || 'VoiceHub Plan';
-      const planPrice = document.querySelector('#payment-plan-price')?.textContent || '';
-      const planCycle = document.querySelector('#payment-plan-cycle')?.textContent || '';
-
-      const userEmail = form.querySelector('[name="user_email"]')?.value || 'devudon958@gmail.com';
-      const templateParams = {
-        full_name: "Subscriber (" + userEmail + ")",
-        user_email: userEmail,
-        phone_number: "Payment Method: " + form.id.replace('payment-', '').replace('-form', '').toUpperCase(),
-        industry_role: planTitle,
-        lead_volume: planPrice + " " + planCycle,
-        message: "Subscription purchase request for " + planTitle + " (" + planPrice + " " + planCycle + ")"
-      };
 
       const submitBtn = form.querySelector('button[type="submit"]');
-      const originalText = submitBtn ? submitBtn.innerHTML : '';
+      const originalText = submitBtn ? submitBtn.innerHTML : 'Submit Payment';
+
       if (submitBtn) {
         submitBtn.disabled = true;
         submitBtn.innerHTML = 'Processing...';
       }
 
-      emailjs.send("service_8wvm7ms", "template_klmzi0l", templateParams)
-        .then(() => {
-          if (paymentModal) paymentModal.classList.remove('active');
-          if (successModal) successModal.classList.add('active');
-          form.reset();
-        })
-        .catch((err) => {
-          console.error("EmailJS payment notification error:", err);
-          if (paymentModal) paymentModal.classList.remove('active');
-          if (successModal) successModal.classList.add('active');
-        })
-        .finally(() => {
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = originalText;
-          }
+      try {
+        const formData = new FormData(form);
+
+        // Include selected plan title and pricing context if present
+        const planTitle = document.querySelector('#payment-plan-title')?.textContent || 'VoiceHub Plan';
+        const planPrice = document.querySelector('#payment-plan-price')?.textContent || '';
+        const planCycle = document.querySelector('#payment-plan-cycle')?.textContent || '';
+        if (!formData.has('selected_plan')) {
+          formData.append('selected_plan', `${planTitle} (${planPrice} ${planCycle})`);
+        }
+
+        const response = await fetch(FORMSUBMIT_AJAX_URL, {
+          method: 'POST',
+          headers: {
+            'Accept': 'application/json'
+          },
+          body: formData
         });
+
+        const data = await response.json();
+
+        if (response.ok && (data.success === 'true' || data.success === true || data.success === undefined)) {
+          if (paymentModal) paymentModal.classList.remove('active');
+          showStatusModal(
+            true,
+            'Payment Request Received!',
+            'Thank you! Our activation team has received your payment submission and will configure your subscription within 15 minutes.'
+          );
+          form.reset();
+        } else {
+          showStatusModal(
+            false,
+            'Something Went Wrong',
+            'We couldn\'t submit your payment details. Please check your information and try again.'
+          );
+        }
+      } catch (err) {
+        console.error('Payment Submission Error:', err);
+        showStatusModal(
+          false,
+          'Something Went Wrong',
+          'A network error occurred while submitting your payment. Please check your connection and try again.'
+        );
+      } finally {
+        if (submitBtn) {
+          submitBtn.disabled = false;
+          submitBtn.innerHTML = originalText;
+        }
+      }
     });
   });
-
-  // Contact Form Submission Handler (id="contact-form")
-  const contactForm = document.querySelector('#contact-form');
-  if (contactForm) {
-    contactForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const form = contactForm;
-      const templateParams = {
-        full_name: form.first_name.value + " " + form.last_name.value,
-        user_email: form.user_email.value,
-        phone_number: form.phone_number.value || "Not provided",
-        industry_role: form.industry_role.value,
-        lead_volume: form.lead_volume.value,
-        message: form.message.value
-      };
-
-      const submitBtn = form.querySelector('button[type="submit"]');
-      const originalText = submitBtn ? submitBtn.innerHTML : '';
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = 'Sending...';
-      }
-
-      emailjs.send("service_8wvm7ms", "template_klmzi0l", templateParams)
-        .then(() => {
-          if (successModal) successModal.classList.add('active');
-          form.reset();
-        })
-        .catch((err) => {
-          console.error("EmailJS error:", err);
-        })
-        .finally(() => {
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = originalText;
-          }
-        });
-    });
-  }
-
-  // Booking Modal Form Submission Handler (id="booking-form")
-  const bookingForm = document.querySelector('#booking-form');
-  if (bookingForm) {
-    bookingForm.addEventListener('submit', (e) => {
-      e.preventDefault();
-      const form = bookingForm;
-      const templateParams = {
-        full_name: form.booking_name ? form.booking_name.value : '',
-        user_email: form.booking_email ? form.booking_email.value : '',
-        phone_number: (form.booking_phone ? form.booking_phone.value : '') || "Not provided",
-        industry_role: form.company_type ? form.company_type.value : '',
-        lead_volume: "Demo Request (" + (form.preferred_datetime ? form.preferred_datetime.value : '') + ")",
-        message: "Preferred Demo Date & Time: " + (form.preferred_datetime ? form.preferred_datetime.value : '')
-      };
-
-      const submitBtn = form.querySelector('button[type="submit"]');
-      const originalText = submitBtn ? submitBtn.innerHTML : '';
-      if (submitBtn) {
-        submitBtn.disabled = true;
-        submitBtn.innerHTML = 'Sending...';
-      }
-
-      emailjs.send("service_8wvm7ms", "template_klmzi0l", templateParams)
-        .then(() => {
-          if (meetingModal) meetingModal.classList.remove('active');
-          if (successModal) successModal.classList.add('active');
-          form.reset();
-        })
-        .catch((err) => {
-          console.error("EmailJS error:", err);
-        })
-        .finally(() => {
-          if (submitBtn) {
-            submitBtn.disabled = false;
-            submitBtn.innerHTML = originalText;
-          }
-        });
-    });
-  }
 
   // Live Hero AI Call Timer
   const heroCallTimer = document.querySelector('#heroCallTimer');
