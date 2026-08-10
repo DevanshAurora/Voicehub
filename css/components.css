@@ -617,15 +617,26 @@
   gap: 10px;
 }
 
-.footer-links a {
+.footer-links a,
+.footer-links span {
   color: var(--footer-text-muted);
-  text-decoration: none;
   font-size: 0.875rem;
-  transition: color var(--transition-fast);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+  display: inline-block;
 }
 
-.footer-links a:hover {
+.footer-links a {
+  text-decoration: none;
+}
+
+.footer-links span {
+  cursor: default;
+}
+
+.footer-links a:hover,
+.footer-links span:hover {
   color: var(--accent-primary);
+  transform: translateX(3px);
 }
 
 /* Footer 3-Column SEO & Services Grid */
